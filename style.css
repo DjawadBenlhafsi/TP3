@@ -1,0 +1,30 @@
+:root {
+    --brown: #ebdd9e;
+}
+
+body {
+  font-family: "Jolly Lodger", system-ui;
+  font-style: normal;
+}
+
+/* page accueil */
+
+.pageaccueil {
+    background-image: url("images/page_accueil.jpg");
+    background-size: cover;
+    background-position: 0% 10%;
+    background-repeat: no-repeat;
+    color: var(--brown);
+}
+
+.container-accueil {
+    margin-left: 20%;
+    margin-top: 11%;
+}
+
+.title {
+    font-size: 150px;
+    text-shadow: 5px 5px 10px #33291b;
+    text-decoration: underline;
+    transform: rotate(-1deg);
+}
