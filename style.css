@@ -1,5 +1,6 @@
 :root {
     --biege: #ebdd9e;
+    --brown: #33291b;
 }
 
 body {
@@ -23,7 +24,7 @@ body {
 }
 
 .title, .start, .info, .no {
-    text-shadow: 5px 5px 10px #33291b;
+    text-shadow: 5px 5px 10px var(--brown);
     transform: rotate(-1deg);
     user-select: none;
 }
@@ -60,5 +61,60 @@ body {
 }
 
 .mainmenu-link:hover {
+    transform: scale(1.1);
+}
+
+/* page info */
+
+.pageinfo {
+    background-image: url("images/info.jpg");
+    background-size: cover;
+    background-position: 0% 0%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: var(--biege);
+    display: flow-root; 
+}
+
+.containerinfo { 
+    background-color: rgba(55, 88, 17, 0.607);
+    padding: 20px;       
+    border-radius: 10px;
+    max-width: 1000px;     
+    margin: 80px auto;
+}
+
+.infotext {
+    font-size: 50px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.titleinfo {
+    font-size: 100px;
+    color: var(--biege);
+    user-select: none;
+}
+
+.returninfo {
+    font-size: 30px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.returninfo {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    padding: 10px 25px;
+    font-size: 50px;
+    color: var(--biege);
+    background-color: rgba(55, 88, 17, 0.607);
+    border-radius: 50px;
+    user-select: none;
+    transition: transform 0.3s ease;
+}
+
+.returninfo:hover {
     transform: scale(1.1);
 }
