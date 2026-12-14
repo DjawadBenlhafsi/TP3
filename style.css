@@ -69,7 +69,7 @@ body {
 .pageinfo {
     background-image: url("images/info.jpg");
     background-size: cover;
-    background-position: 0% 0%;
+    background-position: 0 0;
     background-repeat: no-repeat;
     background-attachment: fixed;
     color: var(--biege);
@@ -117,4 +117,69 @@ body {
 
 .returninfo:hover {
     transform: scale(1.1);
+}
+
+/* page gamefall/gamemaze */
+
+.gamefall {
+    background-image: url("images/fall.png");
+    background-size: cover;
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: var(--biege);
+    display: flow-root; 
+}
+
+.gamefall.gamemaze {
+    background-image: url("images/maze.png");
+}
+
+.containerfall {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 35%;
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-bottom: 8%;
+    background-color: rgba(51, 53, 23, 0.593);
+    border-radius: 50px;
+    padding: 10px 25px;
+}
+
+.textfall {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.continuefall {
+    font-size: 35px;
+    margin: 0;
+    color: var(--biege);
+    background-color: var(--brown);
+    border-radius: 50px;
+    padding: 10px 25px;
+    user-select: none;
+    transition: transform 0.3s ease;
+}
+
+.continuefall:hover {
+    transform: scale(1.1);
+}
+
+/* page gameexit */
+
+.gameexit {
+    background-image: url("images/exit.png");
+    background-size: cover;
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: var(--biege);
+    display: flow-root; 
 }
