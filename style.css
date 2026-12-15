@@ -260,6 +260,11 @@ body {
 
 /* page gamerightpaper */
 
+@keyframes bobbingpaper {
+    0%, 100% { background-position: center center, center center; }
+    50%      { background-position: center calc(50% - 10px), center center; }
+}
+
 .gamerightpaper {
     background-image: url("images/paper.png"), url("images/rightpaper.png");
     background-position: center center;
@@ -267,6 +272,7 @@ body {
     flex-direction: column;
     min-height: 700px;
     margin: 0;
+    animation: bobbingpaper 5s ease-in-out infinite;
 }
 
 .gamerightpaper .containerexit.hub {
@@ -289,6 +295,11 @@ body {
     margin-top: 0px;
 }
 
+@keyframes bobbing {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-10px); }
+}
+
 .wintext {
     font-size: 100px;
     opacity: 0.9;
@@ -296,6 +307,7 @@ body {
     filter: drop-shadow(5px 5px 5px rgb(255, 255, 255)) drop-shadow(-5px -5px 5px rgb(255, 255, 255)) blur(4px);
     user-select: none;
     margin-top: 30px;
+    animation: bobbing 4s ease-in-out infinite;
 }
 
 .menubutton {
