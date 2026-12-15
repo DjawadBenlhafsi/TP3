@@ -111,6 +111,7 @@ body {
     border-radius: 50px;
     user-select: none;
     transition: transform 0.3s ease;
+}
 
 .returninfo:hover {
     transform: scale(1.1);
