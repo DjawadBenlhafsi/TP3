@@ -8,8 +8,54 @@
     <link href="https://fonts.googleapis.com/css2?family=Jolly+Lodger&display=swap" rel="stylesheet">
 </head>
 <body class="gameexit">
+    <div class="numpad">
+        <input type="text" name="reponse" placeholder="Code" autocomplete="off">
+        <button type="button" onclick="verificationReponse()">OK</button>
+    </div>
     <div class="containerexit">
         <h1 class="backexit"><a href="gamehub.html" class="mainmenu-link">Explorer?</a></h1>
     </div>
+
+    <script>
+
+        function verificationReponse() {
+
+            reponse_formulaire = document.querySelector('[name="reponse"]').value;
+
+            bonne_reponse = "525920"; // <--------- METTRE LA BONNE RÉPONSE ICI 
+
+
+
+            if (reponse_formulaire.length === 0) {
+
+                //Si la réponse est vide 
+
+                alert("Vous devez entrer une réponse pour continuer...");
+
+                return false;
+
+            }
+
+
+
+            if (reponse_formulaire === bonne_reponse) {
+
+                //Si la réponse est bonne 
+
+                alert("Bravo! Vous avez réussi!"); // Fait apparaître un pop up 
+
+                window.location.replace("win.html"); // Redirige vers une autre page 
+
+            } else {
+
+                //Si la réponse est mauvaise 
+
+                alert("Mauvaise réponse, essayez encore...");
+
+            }
+
+        }
+
+    </script>
 </body>
 </html>
