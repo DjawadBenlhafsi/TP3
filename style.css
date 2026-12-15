@@ -205,7 +205,7 @@ body {
     margin-top: 590px;
 }
 
-.leftenter, .rightenter {
+.leftenter, .rightenter, .rightpaper {
     font-size: 30px;
     color: white;
     margin: 0px 0px 20px 20px;
@@ -245,7 +245,68 @@ body {
     background-image: url("images/right.jpg");
 }
 
-.gameleft .containerexit.hub,
+.rightpaper {
+    font-size: 50px;
+    translate: 835px 405px;
+}
+
 .gameright .containerexit.hub {
+    margin-top: 567px;
+}
+
+.gameleft .containerexit.hub {
     margin-top: 667px;
+}
+
+/* page gamerightpaper */
+
+.gamerightpaper {
+    background-image: url("images/paper.png"), url("images/rightpaper.png");
+    background-position: center center;
+    display: flex;
+    flex-direction: column;
+    min-height: 700px;
+    margin: 0;
+}
+
+.gamerightpaper .containerexit.hub {
+    margin-top: 670px;
+}
+
+/* page win */
+
+.win {
+    background-image: url("images/win.jpg");
+    display: flex;
+    flex-direction: column;
+    min-height: 700px;
+    margin: 0;
+}
+
+.windiv {
+    display: flex;
+    justify-content: center;
+    margin-top: 0px;
+}
+
+.wintext {
+    font-size: 100px;
+    opacity: 0.9;
+    color: rgb(96, 143, 201);
+    filter: drop-shadow(5px 5px 5px rgb(255, 255, 255)) drop-shadow(-5px -5px 5px rgb(255, 255, 255)) blur(4px);
+    user-select: none;
+    margin-top: 30px;
+}
+
+.menubutton {
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    margin: 460px 20px 30px;
+    padding: 10px 25px;
+    font-size: 35px;
+    color: var(--biege);
+    background-color: var(--brown);
+    border-radius: 50px;
+    user-select: none;
 }
