@@ -6,21 +6,22 @@
 body {
   font-family: "Jolly Lodger", system-ui;
   font-style: normal;
+    background-size: cover;
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: var(--biege);
 }
 
 /* page accueil */
 
 .pageaccueil {
     background-image: url("images/page_accueil.jpg");
-    background-size: cover;
-    background-position: 0% 10%;
-    background-repeat: no-repeat;
-    color: var(--biege);
 }
 
 .container-accueil {
     margin-left: 20%;
-    margin-top: 13%;
+    margin-top: 15%;
 }
 
 .title, .start, .info, .no {
@@ -68,11 +69,6 @@ body {
 
 .pageinfo {
     background-image: url("images/info.jpg");
-    background-size: cover;
-    background-position: 0 0;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    color: var(--biege);
     display: flex;
     flex-direction: column;
     min-height: 720px;
@@ -121,11 +117,6 @@ body {
 
 .gamefall {
     background-image: url("images/fall.png");
-    background-size: cover;
-    background-position: 0 0;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    color: var(--biege);
     display: flex;
     flex-direction: column;
     min-height: 700px;
@@ -173,11 +164,6 @@ body {
 
 .gameexit {
     background-image: url("images/exit.png");
-    background-size: cover;
-    background-position: 0 0;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    color: var(--biege);
     display: flex;
     flex-direction: column;
     min-height: 700px;
@@ -209,11 +195,6 @@ body {
 
 .gamehub {
     background-image: url("images/hub.jpg");
-    background-size: cover;
-    background-position: 0 0;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    color: var(--biege);
     display: flex;
     flex-direction: column;
     min-height: 700px;
@@ -244,4 +225,18 @@ body {
 
 .links {
     display: flex;
+}
+
+/* page gameleft */
+
+.gameleft {
+    background-image: url("images/left.jpg");
+    display: flex;
+    flex-direction: column;
+    min-height: 700px;
+    margin: 0;
+}
+
+.gameleft .containerexit.hub {
+    margin-top: 667px;
 }
