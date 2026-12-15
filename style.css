@@ -163,7 +163,7 @@ body {
 
 
 .gameexit {
-    background-image: url("images/exit.png");
+    background-image: url("images/exit.jpg");
     display: flex;
     flex-direction: column;
     min-height: 700px;
@@ -227,16 +227,25 @@ body {
     display: flex;
 }
 
-/* page gameleft */
+/* pages gameleft / gameright */
 
-.gameleft {
-    background-image: url("images/left.jpg");
+.gameleft,
+.gameright {
     display: flex;
     flex-direction: column;
     min-height: 700px;
     margin: 0;
 }
 
-.gameleft .containerexit.hub {
+.gameleft {
+    background-image: url("images/left.jpg");
+}
+
+.gameright {
+    background-image: url("images/right.jpg");
+}
+
+.gameleft .containerexit.hub,
+.gameright .containerexit.hub {
     margin-top: 667px;
 }
