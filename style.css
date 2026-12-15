@@ -6,11 +6,11 @@
 body {
   font-family: "Jolly Lodger", system-ui;
   font-style: normal;
-    background-size: cover;
-    background-position: 0 0;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    color: var(--biege);
+  background-size: cover;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: var(--biege);
 }
 
 /* page accueil */
@@ -55,8 +55,8 @@ body {
 }
 
 .mainmenu-link {
-    display: inline-block;
-    color: inherit;
+    display: inline-block; /* pour que le texte accepte une largeur, une hauteur et des marges */
+    color: inherit; /*prend la couleur du H1*/
     text-decoration: none;
     transition: transform 0.3s ease;
 }
@@ -204,34 +204,33 @@ body {
     translate: 1030px 280px;
 }
 
+.numpad input,
+.numpad button {
+    font-family: "Jolly Lodger", system-ui;
+    font-size: 30px;
+    border: 5px solid white;
+    outline: none;
+    border-radius: 40px; 
+}
+
 .numpad input {
     width: 300px;
     height: 50px;
-    border-radius: 40px; 
-    border: 5px solid white; 
-    font-family: "Jolly Lodger", system-ui;
     color: var(--biege);
     background-color: rgba(47, 34, 7, 0.377);
-    font-size: 30px;
     text-align: center;
-    outline: none;
 }
 
 .numpad input::placeholder {
-    opacity: 0.6;                              /* the faded "Code" text */
+    opacity: 0.6;
 }
 
 .numpad button {
     height: 60px;
     margin-left: 10px;
-    font-family: "Jolly Lodger", system-ui;
-    font-size: 30px;
     color: white;
     padding: 0 25px;
     background-color: rgba(47, 34, 7, 0.377);
-    border-radius: 40px;
-    border: 5px solid white; 
-    outline: none;
     cursor: pointer;
     transition: transform 0.3s ease;
 }
